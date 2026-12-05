@@ -4,7 +4,6 @@ An n8n workflow that reads every website inquiry the moment it arrives, scores i
 
 Built entirely on free tiers: self-hosted n8n, Gemini API, Airtable, Discord webhook.
 
-**Demo video:** ADD_VIDEO_LINK
 **Write-up:** [case-study.md](case-study.md)
 
 ## Why this exists
@@ -13,7 +12,7 @@ Most businesses with a contact form handle inquiries the same way: they land in 
 
 ## Demo
 
-The demo video linked at the top sends a Hot lead and a Cold lead to the published workflow's production URL and follows them through the workflow.
+https://github.com/user-attachments/assets/beae50dc-89d3-4d66-8103-13cb6985ff4a
 
 ## How it works
 
